@@ -1,0 +1,6 @@
+# monday-excuse entry: local-only files stay out of the repo
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+node_modules/
